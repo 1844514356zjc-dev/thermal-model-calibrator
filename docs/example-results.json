@@ -1,0 +1,79 @@
+{
+  "seed": 42,
+  "true_parameters": {
+    "wiebe_m": 2.2,
+    "ht_scale": 1.25
+  },
+  "noise_std_pa": 15000,
+  "parameter_estimates": [
+    2.2024138180247617,
+    1.2445016982510348
+  ],
+  "parameter_std": [
+    0.003118192976872322,
+    0.01635840555054947
+  ],
+  "correlation": -0.3196117438559034,
+  "attempt_count": 6,
+  "conditions": {
+    "calibration": {
+      "rpm": 1800.0,
+      "p_initial_pa": 140000.0,
+      "t_initial_k": 340.0,
+      "wall_temp_k": 430.0,
+      "heat_j": 900.0,
+      "soc_deg": -12.0,
+      "duration_deg": 55.0
+    },
+    "validation": {
+      "rpm": 2600.0,
+      "p_initial_pa": 140000.0,
+      "t_initial_k": 340.0,
+      "wall_temp_k": 460.0,
+      "heat_j": 1200.0,
+      "soc_deg": -8.0,
+      "duration_deg": 55.0
+    }
+  },
+  "metrics": {
+    "calibration_initial": {
+      "rmse_pa": 462135.34479312674,
+      "mae_pa": 159701.8764029154,
+      "max_abs_error_pa": 1955775.2740965486,
+      "measured_peak_pa": 4862341.527972544,
+      "predicted_peak_pa": 6010646.375035941,
+      "peak_pressure_bias_pa": 1148304.847063397,
+      "peak_pressure_relative_error": 0.236162935173788,
+      "peak_pressure_relative_error_pct": 23.6162935173788,
+      "measured_peak_angle_deg": 22.0,
+      "predicted_peak_angle_deg": 13.0,
+      "peak_angle_bias_deg": -9.0
+    },
+    "calibration": {
+      "rmse_pa": 13881.530364392309,
+      "mae_pa": 11022.74933351646,
+      "max_abs_error_pa": 44332.01617906848,
+      "measured_peak_pa": 4862341.527972544,
+      "predicted_peak_pa": 4836840.22191508,
+      "peak_pressure_bias_pa": -25501.3060574634,
+      "peak_pressure_relative_error": -0.005244655462961013,
+      "peak_pressure_relative_error_pct": -0.5244655462961013,
+      "measured_peak_angle_deg": 22.0,
+      "predicted_peak_angle_deg": 21.0,
+      "peak_angle_bias_deg": -1.0
+    },
+    "validation": {
+      "rmse_pa": 15095.374406028966,
+      "mae_pa": 12013.19368805088,
+      "max_abs_error_pa": 44874.70731753181,
+      "measured_peak_pa": 5310199.941359613,
+      "predicted_peak_pa": 5292550.548891758,
+      "peak_pressure_bias_pa": -17649.392467855476,
+      "peak_pressure_relative_error": -0.0033236775757518014,
+      "peak_pressure_relative_error_pct": -0.33236775757518017,
+      "measured_peak_angle_deg": 25.0,
+      "predicted_peak_angle_deg": 25.0,
+      "peak_angle_bias_deg": 0.0
+    }
+  }
+}

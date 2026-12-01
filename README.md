@@ -1,6 +1,40 @@
 # Thermal-model-calibrator V1
 
+[简体中文](README.zh-CN.md) · [English](README.en.md) · [日本語](README.ja.md) · [Deutsch](README.de.md)
+
 热工模型双参数边界辨识与独立工况验证 CLI。默认示例为单区 Wiebe 燃烧 + 简化传热，参数严格为 `wiebe_m`、`ht_scale`，采用 SciPy `least_squares(method="trf", bounds=...)`，支持可复现的多起点试探、参数耦合诊断与联合置信椭圆。验证工况只用最优参数做前向预测，不重新拟合。
+
+## 运行示例与图表
+
+以下图片来自项目真实生成的合成数据运行（seed=42），不是界面效果图。真值 `wiebe_m=2.2`、`ht_scale=1.25`，压力噪声标准差为 15 kPa；默认共试探 6 个起点。
+
+| 指标 | 样例结果 |
+|---|---:|
+| `wiebe_m`（估计值 ± 1σ） | 2.20241 ± 0.00312 |
+| `ht_scale`（估计值 ± 1σ） | 1.24450 ± 0.01636 |
+| 参数相关系数 ρ₁₂ | −0.3196 |
+| 标定 RMSE | 13.88 kPa |
+| 独立验证 RMSE | 15.10 kPa |
+| 验证峰值压力相对误差 | −0.332% |
+| 验证峰值相位偏差 | 0° |
+
+### 标定前后缸压对比
+
+![标定前后缸压曲线](docs/images/01_calibration_fit.png)
+
+### 独立工况验证（固定参数）
+
+![独立工况缸压预测](docs/images/03_validation_pred.png)
+
+### 残差诊断
+
+![残差随曲轴转角、预测值及分布的诊断图](docs/images/02_residuals_analysis.png)
+
+### 参数不确定性与联合置信椭圆
+
+![双参数边界、标准差和95%联合置信椭圆](docs/images/04_param_uncertainty_ellipse.png)
+
+图表可通过下文命令重新生成。合成恢复只证明实现一致性，不代表真实发动机验证通过。[图表来源与复现说明](docs/images/README.md)。
 
 ## 快速运行
 
