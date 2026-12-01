@@ -1,0 +1,8 @@
+{
+  "parameters": [
+    2.2,
+    1.25
+  ],
+  "seed": 42,
+  "noise_std_pa": 15000.0
+}
