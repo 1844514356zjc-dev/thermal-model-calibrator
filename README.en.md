@@ -1,6 +1,6 @@
 # Thermal-model-calibrator V1
 
-[简体中文](README.zh-CN.md) · [English](README.en.md) · [日本語](README.ja.md) · [Deutsch](README.de.md)
+[English](README.md) · [Chinese](README.zh-CN.md) · [Japanese](README.ja.md) · [German](README.de.md)
 
 A Python CLI for thermal and internal-combustion-engine modeling engineers: identify **exactly two bounded parameters**, then evaluate them on an independent operating condition without refitting. The built-in example combines single-zone Wiebe combustion and simplified heat transfer, estimating `wiebe_m` and `ht_scale`.
 
